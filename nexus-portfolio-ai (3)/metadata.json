@@ -1,0 +1,9 @@
+
+{
+  "name": "Nexus Portfolio AI",
+  "description": "A modern, AI-enhanced professional portfolio with authentication, interactive skill sections, and a Gemini-powered personal assistant chat.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
